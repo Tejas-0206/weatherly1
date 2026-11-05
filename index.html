@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#397de5">
+  <title>Weatherly - Your Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+
+    <header class="topbar">
+      <h2>🌤 Weatherly</h2>
+      <span class="tagline">Your sky, your forecast</span>
+    </header>
+
+    <section class="search-section">
+      <form id="searchForm">
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Search any city..."
+          aria-label="City name"
+          required
+        >
+        <button type="submit">🔍 Search</button>
+      </form>
+
+      <button id="locationBtn" class="location-btn">
+        📍 Use My Location
+      </button>
+    </section>
+
+    <p id="message" role="status">Search for a city to begin ☀️</p>
+
+    <section id="weatherCard" class="weather-card" hidden>
+
+      <div class="weather-content">
+
+        <div class="city-info">
+          <h1 id="cityName">Mumbai</h1>
+          <p id="todayDate"></p>
+        </div>
+
+        <div class="main-weather">
+          <div id="weatherIcon" class="weather-icon">☀️</div>
+          <div>
+            <div id="temperature" class="temperature">30°C</div>
+            <p id="description">Sunny</p>
+          </div>
+        </div>
+
+        <div class="weather-details">
+
+          <div class="detail-box">
+            <span>💧</span>
+            <p>Humidity</p>
+            <strong id="humidity">--%</strong>
+          </div>
+
+          <div class="detail-box">
+            <span>💨</span>
+            <p>Wind speed</p>
+            <strong id="wind">-- km/h</strong>
+          </div>
+
+          <div class="detail-box">
+            <span>🌡️</span>
+            <p>Feels like</p>
+            <strong id="feels">--°C</strong>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="forecastSection" class="forecast-section" hidden>
+      <h2>📅 7-Day Forecast</h2>
+      <div id="forecast" class="forecast-grid"></div>
+    </section>
+
+    <footer>
+      <p>Made with ❤️ by You</p>
+      <p>Weather data provided by
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener">
+          Open-Meteo
+        </a>
+      </p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
